@@ -21,9 +21,9 @@ function dedentString(str) {
 }
 var dedentString_default = dedentString;
 export {
-  dedentString_default as default,
-  dedentString
+  dedentString,
+  dedentString_default as default
 };
 
-//# debugId=E8AC8014E10FC06364756E2164756E21
+//# debugId=848A67AA60865FEB64756E2164756E21
 //# sourceMappingURL=dedentString.js.map
