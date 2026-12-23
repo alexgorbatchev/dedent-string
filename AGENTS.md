@@ -7,6 +7,7 @@ Single-package Bun and TypeScript library. This root file covers the entire repo
 - Build: `bun run build`
 - Test: `bun test`
 - Typecheck: `bun run typecheck`
+- Package commit: `just package-commit` (from a clean revision already on `origin/main`; builds, pushes the files npm would publish to the `package` branch, and prints the SHA). The owner's projects install this package as `github:alexgorbatchev/dedent-string#<sha>`, which needs no npm release. Never rewrite or delete the `package` branch: lockfiles refer to its commits.
 - Package check: `npm pack --dry-run`
 - Full validation: `bun run build && bun test && bun run typecheck && npm pack --dry-run`
 
@@ -23,7 +24,7 @@ Single-package Bun and TypeScript library. This root file covers the entire repo
 ## Boundaries
 - Always: keep changes minimal, preserve the existing Bun-based workflow, and prefer root-level guidance because this repo is a single package.
 - Ask first: dependency changes, CI or hook changes, release workflow changes, and any public API change that affects semver.
-- Never: commit `dist/`, bypass required checks, invent release steps that are not documented in `RELEASING.md`, or claim a task is done while required validation or docs updates are still missing.
+- Never: commit `dist/` outside the `package` branch, bypass required checks, invent release steps that are not documented in `RELEASING.md`, or claim a task is done while required validation or docs updates are still missing.
 
 ## Done Policy
 - Work is done only when the requested changes are implemented, the relevant commands from `## Commands` pass, and required documentation updates are complete.
