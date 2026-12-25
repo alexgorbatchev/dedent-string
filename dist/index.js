@@ -74,12 +74,12 @@ function dedentTemplate(template, values) {
 }
 
 // index.ts
-var package_commits_default = dedentString_default;
+var dedent_string_default = dedentString_default;
 export {
-  dedentString_default as dedentString,
+  dedent_string_default as default,
   dedentTemplate,
-  package_commits_default as default
+  dedentString_default as dedentString
 };
 
-//# debugId=61897A2113CF96CA64756E2164756E21
+//# debugId=EFFB94203F75108264756E2164756E21
 //# sourceMappingURL=index.js.map
