@@ -74,12 +74,12 @@ function dedentTemplate(template, values) {
 }
 
 // index.ts
-var dedent_string_default = dedentString_default;
+var index_default = dedentString_default;
 export {
-  dedent_string_default as default,
+  dedentString_default as dedentString,
   dedentTemplate,
-  dedentString_default as dedentString
+  index_default as default
 };
 
-//# debugId=EFFB94203F75108264756E2164756E21
+//# debugId=17BF903D28CA762B64756E2164756E21
 //# sourceMappingURL=index.js.map
