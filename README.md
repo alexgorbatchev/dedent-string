@@ -64,6 +64,8 @@ Dedents the template first, then replaces placeholders in two modes:
 
 ## Development
 
+Requires Bun 1.5.0 or newer.
+
 ```bash
 bun install
 bun run build

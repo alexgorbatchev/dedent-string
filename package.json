@@ -39,7 +39,7 @@
   "scripts": {
     "build": "bun build ./index.ts ./dedentString.ts ./dedentTemplate.ts --target=node --format=esm --outdir ./dist --entry-naming [name].js --sourcemap && tsc -p tsconfig.build.json && bun run verify:dist",
     "test": "bun test",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "bun check --no-script",
     "verify:dist": "bun ./verifyDistExports.ts",
     "prepare": "husky",
     "prepublishOnly": "bun run build && bun run test && bun run typecheck"
